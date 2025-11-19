@@ -1,0 +1,121 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    min-height: 100vh;
+    background: #e3c7fa;
+}
+.sidebar{
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 80px;
+  height: 100%;
+  background-color: white;
+  padding: 10px 14px;
+  box-shadow: 5px 3px 20px rgba(0, 0, 0, 0.3);
+  transition: width 0.5s ease;
+
+}
+.sidebar.active{
+  width: 240px;
+}
+.logo-content{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.logo{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logo i{
+  font-size: 20px;
+  color: #6b053d;
+}
+.logo-name{
+  font-size:  30px;
+  font-weight: 800;
+  color: #6b053d;
+  opacity:0 ;
+  transition: opacity 0.3s ease;
+}
+.sidebar.active .logo-name{
+  opacity: 1;
+}
+.logo i{
+  cursor: pointer;
+}
+.navlink li{
+  margin-top: 20px;
+  list-style: none;
+}
+.navlink li a{
+  text-decoration: none;
+  align-items: center;
+  display: flex;
+  color: black;
+  padding: 10px;
+  border-radius: 5px;
+  transition: background 0.3s ease;
+}
+.log-out{
+position: absolute;
+bottom: 0;
+left: 0;
+width: 20px;
+}
+.navlink li a:hover{
+background: rgba(243, 238, 238);
+}
+.navlink li i{
+  font-size: 20px;
+  min-width: 40px;
+  text-align: center;
+}
+.list{
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.sidebar.active .list{
+  opacity: 1;
+}
+.navlink li input{
+  width: 100%;
+  padding: 5px;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 16px;
+}
+section{
+  margin-left: 45px;
+}
+.nothing{
+  width: 100px;
+  padding: 30px;
+}
+.home{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 70px;
+  background-color: #fcf8ff;
+  border-radius: 20px;
+  color:#6b053d ;
+  width: 97%;
+  height: 62vh;
+}
+.home img{
+  border-radius: 50%;
+}
+.home h1{
+  font-size: 1.5rem;
+}
+
