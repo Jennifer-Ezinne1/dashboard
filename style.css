@@ -118,4 +118,16 @@ section{
 .home h1{
   font-size: 1.5rem;
 }
+@media(max-width:900px){
+  .sidebar{
+  display: hidden;
+  }
+  .home{
+  display: block;
 
+ }
+ .home img{
+  width: 250px;
+ }
+  
+}

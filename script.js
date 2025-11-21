@@ -21,34 +21,6 @@ Dashboard.addEventListener("click", () =>{
     sidebar.classList.toggle("active");
 })
 
-const profile = document.getElementById("profile");
 
-profile.addEventListener("click", () =>{
-    sidebar.classList.toggle("active");
-})
-
-const Assignment = document.getElementById("Assignment");
-
-Assignment.addEventListener("click", () =>{
-    sidebar.classList.toggle("active");
-})
-
-const Setting = document.getElementById("Setting");
-
-Setting.addEventListener("click", () =>{
-    sidebar.classList.toggle("active");
-})
-
-const Contact = document.getElementById("Contact");
-
-Contact.addEventListener("click", () =>{
-    sidebar.classList.toggle("active");
-})
-
-const logout = document.getElementById("logout");
-
-logout.addEventListener("click", () =>{
-    sidebar.classList.toggle("active");
-})
 
 
